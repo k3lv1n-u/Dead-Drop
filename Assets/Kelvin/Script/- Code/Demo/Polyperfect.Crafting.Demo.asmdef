@@ -1,0 +1,20 @@
+{
+    "name": "Polyperfect.Crafting.Demo",
+    "rootNamespace": "",
+    "references": [
+        "Polyperfect.Common",
+        "Polyperfect.Crafting.Framework",
+        "Polyperfect.Crafting.Integration",
+        "Polyperfect.Crafting.Placement",
+        "AdvancedPeopleSystem2"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

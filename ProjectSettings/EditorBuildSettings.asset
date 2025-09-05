@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scene/Intro.unity
+    guid: 9b7cf66eb144f4e41b7fb7903cb5f82b
+  - enabled: 1
+    path: Assets/Scene/Menu.unity
+    guid: 61b5c91a014a3b4449b4d22cc6a66c7a
+  - enabled: 1
+    path: Assets/Scene/House_out.unity
+    guid: ccc5c1a356751364192194c83e848f4d
+  - enabled: 1
+    path: Assets/Scene/CharacterCustomization.unity
+    guid: 1ca9c607c580936428136e2fdac5a0cc
+  - enabled: 1
+    path: Assets/Scene/House.unity
+    guid: a94b24e1fe9d68f4cb04851f9bc2b889
+  - enabled: 1
+    path: Assets/Scene/Main Battle.unity
+    guid: 583cac251150a834cb3f563ba6b949db
+  - enabled: 1
+    path: Assets/Scene/Forest.unity
+    guid: a3df911cba857b244871ed35fa5e3341
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: d862ff5d4aacff447810aca4f9859ad5, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+  m_UseUCBPForAssetBundles: 0

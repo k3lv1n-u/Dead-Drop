@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cdb7c47cc1e48c0ad335b00d542e0ca, type: 3}
+  m_Name: TreasureWorkBench
+  m_EditorClassIdentifier: 
+  id:
+    val: -4976392406256365993
+  requirements:
+    items:
+    - item: {fileID: 11400000, guid: 88ddab7cf03dbb34b94bd2a04a29dc65, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: cfa9f456e4ae9cd4d9cd52fa8ce02f99, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: e8778b3b83344774980735452c031539, type: 2}
+      count: 1
+  results:
+    items:
+    - item: {fileID: 11400000, guid: 510885392a23d5d49bd3cce773258132, type: 2}
+      count: 1

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f61a449702184401bbb3a4ca124489a8, type: 3}
+  m_Name: Dead Drop
+  m_EditorClassIdentifier: 
+  Objects:
+  - {fileID: 11400000, guid: c8b4b58f6b990ef4786dff0f5e2bfd2f, type: 2}
+  - {fileID: 11400000, guid: 88ddab7cf03dbb34b94bd2a04a29dc65, type: 2}
+  - {fileID: 11400000, guid: cfa9f456e4ae9cd4d9cd52fa8ce02f99, type: 2}
+  - {fileID: 11400000, guid: e8778b3b83344774980735452c031539, type: 2}
+  - {fileID: 11400000, guid: 510885392a23d5d49bd3cce773258132, type: 2}
+  - {fileID: 11400000, guid: 14a37eb31da1f814fada2d4aedc8ea1c, type: 2}
+  - {fileID: 11400000, guid: 807bcd1e29290ae4b99df5494f080008, type: 2}
+  - {fileID: 11400000, guid: b4455b97508c3624f8c1bac0c7c8174b, type: 2}
+  - {fileID: 11400000, guid: 26cc9449a7687f644a12fb13538014f4, type: 2}
+  - {fileID: 11400000, guid: 2e63a0de989983b49bc7725849a63ef0, type: 2}
+  - {fileID: 11400000, guid: 1bb8507b264000a4580ff417887986ef, type: 2}
+  - {fileID: 11400000, guid: a4e4f74e3eaabc4479e174e4c2f8a722, type: 2}
+  - {fileID: 11400000, guid: e1fc14395fc4b8a4490f06b25f47ec5c, type: 2}
+  - {fileID: 11400000, guid: 5c285fb0a4758ed479f9a64bb58507f5, type: 2}
+  - {fileID: 11400000, guid: e88b9a766c1efcc439dd62ddf70f318b, type: 2}
+  - {fileID: 11400000, guid: 80550c38b3987544880e5b2a321432b3, type: 2}
